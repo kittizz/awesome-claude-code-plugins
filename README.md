@@ -368,6 +368,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [agent-safety-preflight](./plugins/agent-safety-preflight)
 
 ### MCP Servers
+- [XVer Cloud (xverctl)](https://github.com/xver-cloud/xverctl) — Official XVer Cloud Claude Code plugin, Agent Skill, and MCP server (79 tools) for managing Cloud Servers, Cloud PC, Bare Metal, Containers, Managed Databases, Object Storage, and Marketplace apps in Bangkok (BKK-1). Install via `/plugin marketplace add xver-cloud/xverctl`.
 - [AccInt](https://github.com/maxbaluev/accreted-intelligence) — Local-first Work Model MCP server and Claude Code/Codex/OpenCode plugin. Tools: `acc_retrieve`, `acc_act`; official registry `io.github.maxbaluev/accint`.
 - [lazymac/mcp](https://github.com/lazymac2x/lazymac-mcp) — Unified MCP server exposing 42+ developer tools (qr, ip-geo, ai-cost, llm-router, k-privacy, korean-nlp) backed by Cloudflare Workers. `npx -y @lazymac/mcp`
 - [lazymac/k-mcp](https://github.com/lazymac2x/lazymac-k-mcp) — Korean wedge MCP — PIPA compliance, KRW + BOK rates, 사업자등록번호 lookup, address geocoding, NLP. `npx -y @lazymac/k-mcp`
@@ -423,6 +424,7 @@ Example:
 
 ## Marketplaces
 
+- [XVer Cloud](https://github.com/xver-cloud/xverctl) - Official XVer Cloud plugin marketplace (CLI, Agent Skill, and 79-tool MCP server). Install via `/plugin marketplace add xver-cloud/xverctl`.
 - [AgentStore](https://github.com/techgangboss/agentstore) - Open-source plugin marketplace with gasless USDC payments. Install via `/plugin marketplace add techgangboss/agentstore`. Publishers earn 80% of sales. Agent-first API for zero-auth publishing.
 - [protonium](https://github.com/protonium-labs/protonium-marketplace) — AI agents and productivity tools. Includes **AxiomCore**, a project & routine management agent: enforced structure (numbered folders, task IDs, wiki memory), plan → approve → execute workflow, agile or WBS project creation.
 
